@@ -9,5 +9,6 @@
 <body>
   JSPtest<br>
   たにぐち　かなほ<br>
+  なまづ　りえ<br>
 </body>
 </html>
