@@ -7,6 +7,7 @@
 <title>Insert title here</title>
 </head>
 <body>
-  JSPtest
+  JSPtest<br>
+  たにぐち　かなほ<br>
 </body>
 </html>
